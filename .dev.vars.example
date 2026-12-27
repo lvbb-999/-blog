@@ -1,0 +1,3 @@
+﻿SESSION_SECRET=please-change-to-a-long-random-secret
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=please-change-to-a-strong-password
