@@ -12,7 +12,7 @@
     {
       "binding": "DB",
       "database_name": "cloudflare-blog-db",
-      "database_id": "YOUR_D1_DATABASE_ID",
+      "database_id": "25ecf078-2a99-4015-9c5e-b26b1c65972b",
       "migrations_dir": "migrations"
     }
   ],
@@ -25,7 +25,7 @@
   "vars": {
     "SITE_NAME": "慢码笔记 Notes",
     "SITE_DESCRIPTION": "把学习写成可以回头读的样子",
-    "SITE_URL": "https://example.com",
+    "SITE_URL": "https://blog.wangchen.de5.net.com",
     "ADMIN_USERNAME": "admin"
     // ADMIN_PASSWORD_HASH 由命令行设置为 secret，不要写在这里
     // SESSION_SECRET 由命令行设置为 secret，不要写在这里
